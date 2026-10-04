@@ -3,425 +3,435 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Shashank Mukkala — Software Engineer</title>
-  <meta name="description" content="Shashank Mukkala — Software Engineer focused on AI systems, full-stack development, cloud, and DevOps.">
+  <title>Shashank Mukkala | AI Engineer &amp; Product Builder</title>
+  <meta name="description" content="I build AI products and get them into people's hands. AI/ML engineer at Accenture for BMW, founder of BappaSeva and YouCanPark, and creator of TelusaBro, a 25K+ Telugu tech community.">
   <meta name="author" content="Shashank Mukkala">
+  <link rel="canonical" href="https://shashankmukkala.github.io/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Shashank Mukkala | Portfolio">
-  <meta property="og:description" content="Software Engineer focused on AI systems, full-stack development, cloud, and DevOps.">
+  <!-- Open Graph (absolute URLs so LinkedIn / X previews work) -->
+  <meta property="og:title" content="Shashank Mukkala | AI Engineer & Product Builder">
+  <meta property="og:description" content="Production AI at BMW. Four 0→1 products with real users. 1M+ views explaining AI in Telugu.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/me1.jpeg">
+  <meta property="og:url" content="https://shashankmukkala.github.io/">
+  <meta property="og:image" content="https://shashankmukkala.github.io/images/me1.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#161A3A">
 
-  <!-- Favicon -->
   <link rel="icon" href="images/me1.jpeg" type="image/jpeg">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..125,300..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="antialiased text-gray-900 bg-white">
+<body data-lens="all">
 
-  <!-- ── Floating pill nav ── -->
-  <nav class="fixed w-full top-6 z-50">
-    <div class="max-w-5xl mx-auto px-4">
-      <div id="nav-pill" class="bg-white/95 backdrop-blur rounded-full shadow-md border px-3 py-2 flex items-center justify-between">
-        <div class="flex items-center gap-4">
-          <a class="bg-gray-100 text-gray-900 font-semibold rounded-full px-4 py-2 text-sm" href="#hero">SM</a>
-          <ul class="hidden md:flex gap-1 items-center">
-            <li><a class="nav-link" href="#about-section">About</a></li>
-            <li><a class="nav-link" href="#work-section">Work</a></li>
-            <li><a class="nav-link" href="#projects-section">Projects</a></li>
-            <li><a class="nav-link" href="#community-section">Community</a></li>
-          </ul>
-        </div>
-        <div class="flex items-center gap-3">
-          <div id="nav-time" class="text-sm text-gray-700 bg-white rounded-full px-3 py-2 shadow-sm border">--:-- IST</div>
-          <a class="text-sm bg-black text-white rounded-full px-4 py-2 shadow-sm font-medium" href="#contact-section">Get in Touch</a>
-        </div>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-name" href="#top">Shashank Mukkala</a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#loop">How I work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-ink btn-sm" href="Resume/ShashankMukkala___Resume_AI.pdf" target="_blank" rel="noopener">Resume</a>
     </div>
-  </nav>
+  </header>
 
-  <!-- ── Hero ── -->
-  <main id="hero" class="min-h-screen flex items-center pt-10">
-    <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+  <main id="main">
 
-      <div class="py-16">
-        <p class="text-3xl text-gray-300 italic font-playfair fade-item delay-1">Hello!</p>
-        <h1 class="mt-6 font-extrabold text-6xl md:text-7xl leading-tight font-poppins">
-          <span class="block fade-item delay-2">I'm</span>
-          <span class="block text-black fade-item delay-3">Shashank Mukkala<span class="text-black">.</span></span>
-        </h1>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-telugu" aria-hidden="true">శశాంక్</p>
+          <h1 class="hero-name">Shashank Mukkala</h1>
+          <p class="hero-thesis">I build AI products and get them into people's hands.</p>
+          <p class="hero-now">AI/ML engineer at Accenture for BMW, in Hyderabad. 4 years shipping production systems, plus four products of my own.</p>
 
-        <div class="mt-5 fade-item delay-4">
-          <span id="typing-animation" class="hero-typing"></span>
-        </div>
-
-        <p class="mt-3 hero-subtitle fade-item delay-5">Software Engineer | AI &amp; Full Stack</p>
-
-        <p class="mt-5 text-lg text-gray-800 max-w-xl fade-item delay-6">I build systems that learn, scale, and simplify complexity.</p>
-        <p class="mt-2 text-sm text-gray-500 fade-item delay-7">Currently at Accenture · BMW AI Team · Hyderabad, India</p>
-
-        <div class="mt-8 flex items-center gap-4">
-          <a class="inline-block bg-yellow-400 text-black px-5 py-2.5 rounded-md font-semibold shadow fade-item delay-7" href="#contact-section">Let's talk</a>
-          <a class="inline-block text-sm text-gray-600 border border-gray-300 px-5 py-2.5 rounded-md font-medium fade-item delay-7 hover:border-gray-500" href="#work-section">View Work</a>
-        </div>
-      </div>
-
-      <div class="py-16 flex justify-center md:justify-end">
-        <div class="relative w-72 md:w-80">
-          <div class="polaroid">
-            <div class="polaroid-frame overflow-hidden">
-              <img src="images/me1.jpeg" alt="Shashank Mukkala" class="hero-img">
-            </div>
-            <div class="polaroid-caption">me.jpeg</div>
+          <div class="hero-actions">
+            <a class="btn btn-turmeric" href="#picker">See work for your role</a>
+            <a class="btn btn-line" href="mailto:mukkalashashank17@gmail.com">Email me</a>
           </div>
         </div>
+
+        <figure class="hero-photo">
+          <img src="images/me1.jpeg" alt="Portrait of Shashank Mukkala" width="420" height="520">
+        </figure>
       </div>
 
-    </div>
+      <!-- Role picker: for the visitor who is hiring -->
+      <div class="wrap">
+        <fieldset class="picker" id="picker">
+          <div class="picker-head">
+            <legend class="picker-q">What are you hiring for?</legend>
+            <p class="picker-sub">Pick a role and the page highlights the work that matters for it.</p>
+            <button type="button" class="picker-reset" id="picker-reset">Show everything</button>
+          </div>
+
+          <div class="picker-tiles">
+            <label class="tile">
+              <input type="radio" name="lens" value="ai">
+              <span class="tile-inner">
+                <span class="tile-glyph" aria-hidden="true">ఏ</span>
+                <span class="tile-title">AI Engineer</span>
+                <span class="tile-hint">RAG, multi-agent systems, MCP, voice AI</span>
+              </span>
+            </label>
+            <label class="tile">
+              <input type="radio" name="lens" value="product">
+              <span class="tile-inner">
+                <span class="tile-glyph" aria-hidden="true">ప్</span>
+                <span class="tile-title">Product Engineer</span>
+                <span class="tile-hint">0→1 launches, full stack, real users</span>
+              </span>
+            </label>
+            <label class="tile">
+              <input type="radio" name="lens" value="devrel">
+              <span class="tile-inner">
+                <span class="tile-glyph" aria-hidden="true">డె</span>
+                <span class="tile-title">Developer Relations</span>
+                <span class="tile-hint">Demos, tutorials, 1M+ views of content</span>
+              </span>
+            </label>
+            <label class="tile">
+              <input type="radio" name="lens" value="gtm">
+              <span class="tile-inner">
+                <span class="tile-glyph" aria-hidden="true">గ్రో</span>
+                <span class="tile-title">Technical GTM</span>
+                <span class="tile-hint">Outreach, partnerships, organic growth</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="picker-result">
+            <p class="lens-pitch" id="lens-pitch" aria-live="polite">One person across the whole loop: build it, ship it, explain it, grow it.</p>
+            <a class="picker-jump" href="#loop">See the highlighted work</a>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <!-- The loop -->
+    <section class="section" id="loop">
+      <div class="wrap">
+        <h2 class="h2">How I work</h2>
+        <p class="lede">Most people own one step. I've done all four, on real products, with real users.</p>
+
+        <ol class="loop">
+          <li class="loop-step" data-for="ai">
+            <span class="loop-n">1</span>
+            <h3>Build</h3>
+            <p>An enterprise AI platform on Vertex AI with RAG, multi-agent LangGraph workflows and MCP tool integrations. It cut manual operational effort at BMW by <strong>50%</strong>.</p>
+          </li>
+          <li class="loop-step" data-for="product">
+            <span class="loop-n">2</span>
+            <h3>Ship</h3>
+            <p>Four products taken from idea to real users: BappaSeva, YouCanPark, an AI gifting concierge that earned <strong>₹5K+</strong>, and a voice agent in progress.</p>
+          </li>
+          <li class="loop-step" data-for="devrel">
+            <span class="loop-n">3</span>
+            <h3>Explain</h3>
+            <p><strong>40+</strong> technical explainers in Telugu reaching <strong>1M+ views</strong>, made with an AI pipeline I built for research, script, voice and video.</p>
+          </li>
+          <li class="loop-step" data-for="gtm">
+            <span class="loop-n">4</span>
+            <h3>Grow</h3>
+            <p><strong>150+</strong> cold calls and messages, <strong>350+</strong> pandals onboarded, <strong>50K+</strong> organic visits, and a brand partnership with Paradise.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="wrap">
+        <h2 class="h2">Experience</h2>
+
+        <div class="jobs">
+          <article class="job" data-for="ai product devrel">
+            <p class="job-when">May 2024 – now</p>
+            <div>
+              <h3 class="job-role">AI/ML Computational Engineer</h3>
+              <p class="job-org">Accenture, for BMW</p>
+              <ul class="job-points">
+                <li>Architected a cloud-native enterprise AI platform on Google Cloud Vertex AI that connects Jira, ServiceNow, SAP and Confluence, and cut manual operational effort by 50%.</li>
+                <li>Built AI automation for about 2,500 operational tickets, using contextual retrieval, classification, summarisation and automated routing.</li>
+                <li>Designed multi-agent workflows with LangGraph, LangChain and A2A, exposed enterprise tools through MCP, and traced and evaluated them in LangSmith.</li>
+                <li>Added human-in-the-loop approval gates, guardrails, fallbacks and controlled tool execution for agents that take real actions.</li>
+                <li>Turned business requirements into working demos, reusable FastAPI integrations and documentation for engineering and business teams.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job" data-for="product">
+            <p class="job-when">Nov 2022 – May 2024</p>
+            <div>
+              <h3 class="job-role">Full Stack Software Engineer, Enterprise Integration</h3>
+              <p class="job-org">Accenture, for BMW</p>
+              <ul class="job-points">
+                <li>Led a zero-downtime migration of 400+ production integration interfaces (IBM IIB to ACE12/13) with 100% success and no SLA breaches.</li>
+                <li>Designed event-driven integrations with Kafka, IBM MQ and IBM App Connect for systems across 50+ global markets.</li>
+                <li>Improved throughput by 35% through Kafka tuning, and cut deployment failures by 40% through CI/CD and observability work.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job" data-for="product">
+            <p class="job-when">May – Sep 2022</p>
+            <div>
+              <h3 class="job-role">Software Engineer Intern, Full Stack</h3>
+              <p class="job-org">Cognizant</p>
+              <ul class="job-points">
+                <li>Built backend services for an internal enterprise AI assistant: API integration, caching and query orchestration.</li>
+                <li>Implemented Spring Security, OAuth2, JWT and RBAC, which cut unauthorised access attempts by 50%.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="edu">B.Tech in Computer Science &amp; Engineering, Vardhaman College of Engineering, Hyderabad (2018–2022). CGPA 8.0.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="h2">Projects</h2>
+        <p class="lede">Things I built on my own time and put in front of real people.</p>
+
+        <!-- Featured -->
+        <article class="feature" data-for="product gtm">
+          <a class="feature-art" href="https://bappa-seva.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open BappaSeva">
+            <span class="feature-telugu" aria-hidden="true">బప్పా సేవ</span>
+            <span class="feature-art-name">BappaSeva</span>
+          </a>
+          <div class="feature-body">
+            <p class="proj-meta"><span class="status status-live">Live</span> Founder, product and growth</p>
+            <h3 class="feature-title">BappaSeva: find Ganesh mandapams and annadhanam near you</h3>
+            <p>Festival information was scattered across WhatsApp groups and word of mouth. I built a single place to discover mandapams and seva, then took it to users myself through cold calls, QR posters, creator collaborations and direct organiser onboarding.</p>
+            <dl class="figures">
+              <div><dt>Pandals onboarded</dt><dd>350+</dd></div>
+              <div><dt>Organic visits</dt><dd>50K+</dd></div>
+              <div><dt>Brand partners</dt><dd>Paradise +2</dd></div>
+            </dl>
+            <div class="proj-links">
+              <a class="btn btn-ink btn-sm" href="https://bappa-seva.vercel.app" target="_blank" rel="noopener noreferrer">Visit BappaSeva</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="proj-list">
+
+          <article class="proj" data-for="ai product devrel">
+            <div class="proj-art art-voice" aria-hidden="true"><span>Voice AI</span></div>
+            <div class="proj-body">
+              <p class="proj-meta"><span class="status status-wip">Building</span> 2026</p>
+              <h3 class="proj-title">Restaurant Voice AI</h3>
+              <p>A real-time voice agent that talks to restaurant customers and turns the conversation into structured feedback. The pipeline runs voice, speech processing, LLM reasoning and then structured output, and I tune it for latency and reliability.</p>
+              <p class="proj-stack">LiveKit, LLMs, Python</p>
+            </div>
+          </article>
+
+          <article class="proj" data-for="product gtm">
+            <a class="proj-art art-park" href="https://youcanpark.in" target="_blank" rel="noopener noreferrer" aria-label="Open YouCanPark"><span>YouCanPark</span></a>
+            <div class="proj-body">
+              <p class="proj-meta"><span class="status status-live">Live</span> Founder and technical lead</p>
+              <h3 class="proj-title">YouCanPark: parking marketplace</h3>
+              <p>Owners list unused parking spaces and drivers find and book them. I own the architecture, engineering and UX. Customer conversations turned up 2–3 B2B opportunities.</p>
+              <p class="proj-stack">Flutter, Supabase, PostgreSQL, serverless functions</p>
+              <div class="proj-links"><a href="https://youcanpark.in" target="_blank" rel="noopener noreferrer">youcanpark.in</a></div>
+            </div>
+          </article>
+
+          <article class="proj" data-for="ai product gtm">
+            <a class="proj-art" href="https://secret-santa-one-brown.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the AI gifting concierge"><img src="images/secret santa.png" alt="" loading="lazy"></a>
+            <div class="proj-body">
+              <p class="proj-meta"><span class="status status-live">Live</span> Founder and builder</p>
+              <h3 class="proj-title">AI gifting concierge for Secret Santa</h3>
+              <p>I spotted a gap in BMW's Secret Santa gifting, built an AI concierge for it and drove adoption inside the BMW community. Amazon Affiliate integration turned it into ₹5K+ of revenue.</p>
+              <p class="proj-stack">AI, full stack, Amazon Affiliate API</p>
+              <div class="proj-links">
+                <a href="https://secret-santa-one-brown.vercel.app" target="_blank" rel="noopener noreferrer">Try it</a>
+                <a href="https://github.com/shashankmukkala/Secret-santa" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj" data-for="devrel gtm ai">
+            <a class="proj-art art-logo" href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer" aria-label="Open TelusaBro on Instagram"><img src="images/telusabro-logo.jpeg" alt="" loading="lazy"></a>
+            <div class="proj-body">
+              <p class="proj-meta"><span class="status status-live">Public</span> Founder</p>
+              <h3 class="proj-title">TelusaBro: AI and tech, explained in Telugu</h3>
+              <p>A Telugu-first education platform with 40+ explainers, 25K+ followers and 1M+ views. I made it with an AI-assisted pipeline that goes from research to script to AI voice to video.</p>
+              <p class="proj-stack">LLMs, AI voice, video, content strategy</p>
+              <div class="proj-links"><a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer">@telusabro</a></div>
+            </div>
+          </article>
+
+          <article class="proj" data-for="ai">
+            <div class="proj-art"><img src="images/QueuePilot.jpg" alt="" loading="lazy"></div>
+            <div class="proj-body">
+              <p class="proj-meta">AI tool</p>
+              <h3 class="proj-title">QueuePilot: AI troubleshooting assistant</h3>
+              <p>Automates triage steps and turns complex runbooks into short, actionable guidance. It cut manual debugging effort by 40%.</p>
+              <p class="proj-stack">Agentic AI, RAG, Vertex AI</p>
+            </div>
+          </article>
+
+          <article class="proj" data-for="gtm">
+            <div class="proj-art art-mothe" aria-hidden="true"><span>మోతెబరి</span></div>
+            <div class="proj-body">
+              <p class="proj-meta"><span class="status status-wip">R&amp;D</span> Co-founder, community and marketing</p>
+              <h3 class="proj-title">Mothebari: Telangana apparel and community</h3>
+              <p>A culture-rooted apparel brand, building its audience before launch through Instagram storytelling and consumer research across Telangana's districts.</p>
+              <p class="proj-stack">Brand positioning, community, research</p>
+            </div>
+          </article>
+
+          <article class="proj" data-for="product">
+            <div class="proj-art"><img src="images/pro5.png" alt="" loading="lazy"></div>
+            <div class="proj-body">
+              <p class="proj-meta">Full stack</p>
+              <h3 class="proj-title">The Theater</h3>
+              <p>A theatre management platform built on APIs and PostgreSQL, deployed on Azure with Docker, Nginx and a load balancer.</p>
+              <p class="proj-stack">Node.js, PostgreSQL, Azure, Docker</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="more"><a href="https://github.com/shashankmukkala" target="_blank" rel="noopener noreferrer">See more on GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- Community -->
+    <section class="band" id="community" data-for="devrel gtm">
+      <div class="wrap band-grid">
+        <div>
+          <p class="band-telugu" aria-hidden="true">తెలుసా బ్రో?</p>
+          <h2 class="h2 h2-light">I explain AI to people who were left out of the conversation</h2>
+          <p class="band-text">TelusaBro started as an experiment: could hard topics like RAG, agents and system design land in Telugu? I treat every post as a product test. I try hooks, formats and channels, read the engagement data, and iterate.</p>
+          <p class="band-text">I also made an AI-generated launch video for Tasty Gold's Heartiva Rice Bran Oil, which brought the same pipeline into brand marketing.</p>
+          <a class="btn btn-turmeric" href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer">Watch on Instagram</a>
+        </div>
+        <dl class="band-figures">
+          <div><dd>25K+</dd><dt>followers</dt></div>
+          <div><dd>1M+</dd><dt>views</dt></div>
+          <div><dd>40+</dd><dt>explainers</dt></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2 class="h2">Toolkit</h2>
+        <div class="skills">
+          <div class="skill" data-for="ai devrel"><h3>AI engineering</h3><p>LLMs, RAG, embeddings, vector search, agents, tool calling, prompt and context engineering, evals, voice AI, Indic-language AI</p></div>
+          <div class="skill" data-for="ai devrel"><h3>AI frameworks</h3><p>LangGraph, LangChain, LlamaIndex, LangSmith, MCP, A2A, LiveKit, Hugging Face, ChromaDB, Vertex AI</p></div>
+          <div class="skill" data-for="product ai"><h3>Languages and backend</h3><p>Python, TypeScript, Java, SQL, C++, FastAPI, Spring Boot, Node.js, REST, webhooks, OAuth2, JWT</p></div>
+          <div class="skill" data-for="product"><h3>Frontend and data</h3><p>React, Flutter, Supabase, PostgreSQL, MongoDB, Redis, BigQuery, Cosmos DB</p></div>
+          <div class="skill" data-for="product ai"><h3>Cloud and infrastructure</h3><p>GCP, AWS, Azure, Docker, Kubernetes, Terraform, Kafka, IBM MQ, ArgoCD, Jenkins, Prometheus, Grafana</p></div>
+          <div class="skill" data-for="devrel"><h3>Developer experience</h3><p>Technical demos, AI prototypes, tutorials, reference implementations, documentation, developer education</p></div>
+          <div class="skill" data-for="gtm"><h3>Growth and GTM</h3><p>Customer discovery, cold outreach, partnerships, product marketing, community building, SEO and GEO, growth analytics</p></div>
+          <div class="skill" data-for="devrel gtm"><h3>Content and design</h3><p>Short-form video, editing, visual storytelling, AI image, video and voice, Figma, Canva</p></div>
+        </div>
+
+        <h3 class="h3">Certifications</h3>
+        <ul class="certs">
+          <li><strong>Claude Certified Architect: Foundations</strong> Anthropic</li>
+          <li><strong>Professional Machine Learning Engineer</strong> Google Cloud</li>
+          <li><strong>Generative AI Leader</strong> Google</li>
+          <li><strong>Associate Cloud Engineer</strong> Google Cloud</li>
+          <li><strong>Azure Fundamentals (AZ-900)</strong> Microsoft</li>
+          <li><strong>Security, Compliance &amp; Identity (SC-900)</strong> Microsoft</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt contact" id="contact">
+      <div class="wrap">
+        <h2 class="h2">Let's talk</h2>
+        <p class="lede">I'm looking for AI engineering, product engineering, developer relations and technical GTM roles. The fastest way to reach me is email.</p>
+
+        <div class="email-row">
+          <a class="email" href="mailto:mukkalashashank17@gmail.com">mukkalashashank17@gmail.com</a>
+          <button class="btn btn-line btn-sm" type="button" id="copy-email" data-email="mukkalashashank17@gmail.com">Copy email</button>
+        </div>
+
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/shashankmukkala/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/shashankmukkala" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="tel:+917995978178">+91 79959 78178</a></li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
-  <!-- ── About ── -->
-  <section id="about-section" class="about-section py-24">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="section-label">ABOUT</div>
-      <h2 class="section-heading">About Me</h2>
-
-      <div class="about-body mt-6">
-        <p class="about-opener fade-item delay-1">Engineer. Builder. Creator.</p>
-        <p class="fade-item delay-2">I spend my days working on <span class="highlight">distributed systems</span>, <span class="highlight">AI pipelines</span>, and cloud infrastructure. My evenings go into building my own apps and breaking down complex engineering concepts for a community of <span class="highlight">25K+ developers</span>.</p>
-        <p class="fade-item delay-3 about-emphasis">I believe the best engineers don't just code. They ship, teach, and keep building even when nobody asked them to.</p>
-      </div>
-
-      <!-- Skills -->
-      <div class="skills-block mt-14 fade-item delay-6">
-        <p class="skills-title">Skills</p>
-
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Java, Spring Boot, REST APIs</span><span class="skill-pct">90%</span></div>
-          <div class="skill-track"><div class="skill-fill" style="width:90%"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">React, Node.js, Express, PostgreSQL</span><span class="skill-pct">88%</span></div>
-          <div class="skill-track"><div class="skill-fill" style="width:88%"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">AI/ML (RAG, LSTM, GenAI)</span><span class="skill-pct">85%</span></div>
-          <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Cloud (GCP, Azure, AWS)</span><span class="skill-pct">87%</span></div>
-          <div class="skill-track"><div class="skill-fill" style="width:87%"></div></div>
-        </div>
-
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">DevOps (Docker, Kubernetes, Jenkins, ArgoCD)</span><span class="skill-pct">84%</span></div>
-          <div class="skill-track"><div class="skill-fill" style="width:84%"></div></div>
-        </div>
-
-      </div>
-
-      <!-- LinkedIn CTA -->
-      <div class="mt-10 fade-item delay-7">
-        <a href="https://www.linkedin.com/in/shashankmukkala/" target="_blank" rel="noopener noreferrer" class="about-linkedin-btn">View LinkedIn Profile ↗</a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ── Work / Experience ── -->
-  <section id="work-section" class="work-section py-24">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="section-label">EXPERIENCE</div>
-      <h2 class="section-heading">Work</h2>
-      <p class="section-sub mt-2">Professional experience building AI systems, backend services, and cloud-native platforms.</p>
-
-      <div class="exp-timeline mt-12">
-        <div class="exp-line"></div>
-
-        <div class="exp-item fade-item delay-1">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div>
-                <p class="exp-company">Accenture · BMW Platform</p>
-                <h3 class="exp-role">Software Engineer – AI/ML Computational Science Analyst</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-duration">Nov 2022 — Present</span>
-                <span class="exp-badge">Current</span>
-              </div>
-            </div>
-            <p class="exp-impact">Built Java backend systems, AI workflows, and DevOps pipelines serving 50+ global markets at BMW</p>
-            <div class="exp-tags">
-              <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">GCP</span><span class="tag">Vertex AI</span><span class="tag">React</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">CI/CD</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="exp-item fade-item delay-2">
-          <div class="exp-dot exp-dot-past"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div>
-                <p class="exp-company">Cognizant</p>
-                <h3 class="exp-role">Software Engineer Intern</h3>
-              </div>
-              <div class="exp-right">
-                <span class="exp-duration">May 2022 — Sep 2022</span>
-              </div>
-            </div>
-            <p class="exp-impact">Built and secured backend microservices and REST APIs — implemented OAuth2, Spring Security, and CI/CD integrations</p>
-            <div class="exp-tags">
-              <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">OAuth2</span><span class="tag">Spring Security</span><span class="tag">Microservices</span><span class="tag">CI/CD</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Education -->
-      <div class="edu-block mt-16 fade-item delay-3">
-        <div class="section-label">EDUCATION</div>
-        <h2 class="section-heading">Education</h2>
-        <div class="edu-card">
-          <div>
-            <h3 class="edu-degree">B.Tech, Computer Science Engineering</h3>
-            <p class="edu-school">Vardhaman College of Engineering</p>
-          </div>
-          <span class="edu-cgpa">CGPA 8.0</span>
-        </div>
-      </div>
-
-      <!-- Download Resume -->
-      <div class="mt-10 text-center fade-item delay-4">
-        <a href="#" class="download-resume-btn">Download Resume ↓</a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ── Projects ── -->
-  <section id="projects-section" class="projects-section py-24">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="section-label">SELECTED WORK</div>
-      <h2 class="section-heading">Projects</h2>
-      <p class="section-sub">Spanning AI systems, full-stack engineering, and developer platforms.</p>
-
-      <div class="projects-grid mt-10">
-
-        <div class="project-card fade-item delay-1">
-          <a href="https://secret-santa-rkk9myrx8-shashanks-projects-b58e69bc.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-img-wrap">
-            <img src="images/secret santa.png" alt="Secret Santa App" class="project-img">
-          </a>
-          <div class="project-body">
-            <h3 class="project-title">Secret Santa App (500+ Users)</h3>
-            <p class="project-desc">Built and deployed an end-to-end AI-integrated gifting full-stack application with 500+ users. Documented deployment reduced setup time by 70%.</p>
-            <div class="project-footer">
-              <div class="project-tags"><span class="tag">Full Stack</span><span class="tag">AI</span><span class="tag">Vercel</span></div>
-              <div class="project-links">
-                <a href="https://github.com/shashankmukkala/Secret-santa" target="_blank" rel="noopener noreferrer" class="proj-link">GH ↗</a>
-                <a href="https://secret-santa-rkk9myrx8-shashanks-projects-b58e69bc.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link">Live ↗</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card fade-item delay-2">
-          <div class="project-img-wrap">
-            <img src="images/QueuePilot.jpg" alt="QueuePilot" class="project-img">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">QueuePilot — AI Troubleshooting Assistant</h3>
-            <p class="project-desc">Reduced manual debugging effort by 40% by automating triage steps and converting complex workflows into simple, actionable guidance.</p>
-            <div class="project-footer">
-              <div class="project-tags"><span class="tag">Agentic AI</span><span class="tag">RAG</span><span class="tag">Vertex AI</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card fade-item delay-3">
-          <div class="project-img-placeholder">
-            <span class="parkin-label">P</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">ParkIN — Parking Marketplace</h3>
-            <p class="project-desc">End-to-end parking platform where owners list unused spaces and customers discover, book, and pay inside the app. Covers map discovery, booking, vehicle management, saved spaces, notifications, and owner–customer chat.</p>
-            <div class="project-footer">
-              <div class="project-tags"><span class="tag">Flutter</span><span class="tag">Riverpod</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="projects-grid-2 mt-6">
-
-        <div class="project-card fade-item delay-4">
-          <div class="project-img-wrap project-img-wrap-logo">
-            <img src="images/telusabro-logo.jpeg" alt="TelusaBro" class="project-img project-img-contain">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">TelusaBro — Tech Learning Platform</h3>
-            <p class="project-desc">Created 40+ beginner-friendly AI and engineering explainers, generating 1M+ impressions with structured learning content.</p>
-            <div class="project-footer">
-              <div class="project-tags"><span class="tag">Content</span><span class="tag">Community</span></div>
-              <div class="project-links">
-                <a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer" class="proj-link">↗</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card fade-item delay-5">
-          <div class="project-img-wrap">
-            <img src="images/pro5.png" alt="The Theater" class="project-img">
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">The Theater</h3>
-            <p class="project-desc">Built a theater management platform with APIs and PostgreSQL, then deployed it using Azure, Docker, Nginx, and ALB.</p>
-            <div class="project-footer">
-              <div class="project-tags"><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Azure</span><span class="tag">Docker</span></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Community ── -->
-  <section id="community-section" class="community-section py-24">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="section-label">COMMUNITY</div>
-      <h2 class="section-heading community-heading">Impact</h2>
-
-      <div class="stats-row mt-10">
-        <div class="stat-block fade-item delay-1">
-          <span class="stat-number">5</span>
-          <span class="stat-label">Certifications</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-block fade-item delay-2">
-          <span class="stat-number">40+</span>
-          <span class="stat-label">Technical Posts</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-block fade-item delay-3">
-          <span class="stat-number">1M+</span>
-          <span class="stat-label">Content Views</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-block fade-item delay-4">
-          <span class="stat-number">17K+</span>
-          <span class="stat-label">Followers</span>
-        </div>
-      </div>
-
-      <div class="telusabro-card mt-12 fade-item delay-5">
-        <img src="images/telusabro-logo.jpeg" alt="TelusaBro" class="telusabro-logo">
-        <div class="telusabro-right">
-          <h3 class="telusabro-title">TelusaBro</h3>
-          <p class="telusabro-desc">Founder of TelusaBro (17K+ followers). Produced 40+ technical videos on Cloud, DevOps, and System Design with 1M+ views. Hosted webinars, hackathons, and AMA sessions.</p>
-          <div class="telusabro-actions">
-            <a href="https://github.com/shashankmukkala" target="_blank" rel="noopener noreferrer" class="community-btn">GitHub ↗</a>
-            <a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer" class="community-btn community-btn-outline">Instagram ↗</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Contact ── -->
-  <section id="contact-section" class="contact-section py-24">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="section-label">LET'S CONNECT</div>
-      <h2 class="section-heading">Contact</h2>
-      <p class="section-sub">Below are the details to reach out to me!</p>
-
-      <div class="contact-grid mt-10">
-
-        <a href="https://www.linkedin.com/in/shashankmukkala/" target="_blank" rel="noopener noreferrer" class="contact-card fade-item delay-1">
-          <div class="contact-icon">in</div>
-          <div>
-            <p class="contact-label">LinkedIn</p>
-            <p class="contact-value">shashankmukkala</p>
-          </div>
-        </a>
-
-        <a href="mailto:mukkalashashank17@gmail.com" class="contact-card fade-item delay-2">
-          <div class="contact-icon">@</div>
-          <div>
-            <p class="contact-label">Email</p>
-            <p class="contact-value">mukkalashashank17@gmail.com</p>
-          </div>
-        </a>
-
-        <a href="tel:+917995978178" class="contact-card fade-item delay-3">
-          <div class="contact-icon">☎</div>
-          <div>
-            <p class="contact-label">Phone</p>
-            <p class="contact-value">+91 7995978178</p>
-          </div>
-        </a>
-
-        <a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer" class="contact-card fade-item delay-4">
-          <div class="contact-icon">◎</div>
-          <div>
-            <p class="contact-label">Instagram</p>
-            <p class="contact-value">@telusabro</p>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Footer ── -->
-  <footer class="site-footer">
-    <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-      <p class="footer-copy">© 2025 Shashank Mukkala. All rights reserved.</p>
-      <div class="flex gap-6">
-        <a href="https://github.com/shashankmukkala" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
-        <a href="https://www.linkedin.com/in/shashankmukkala/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
-        <a href="https://www.instagram.com/telusabro/" target="_blank" rel="noopener noreferrer" class="footer-link">TelusaBro</a>
-      </div>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Shashank Mukkala, Hyderabad</p>
+      <p>Built by hand, no template.</p>
     </div>
   </footer>
 
   <script>
-    const timeEl = document.getElementById('nav-time');
-    const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
-    function updateNavTime() { if (!timeEl) return; timeEl.textContent = fmt.format(new Date()) + ' IST'; }
-    updateNavTime();
-    setInterval(updateNavTime, 1000);
-  </script>
+    (function () {
+      const lenses = {
+        all:     "One person across the whole loop: build it, ship it, explain it, grow it.",
+        ai:      "Production RAG and multi-agent systems at BMW with LangGraph, MCP, A2A and LangSmith on Vertex AI. Now building a real-time voice agent on LiveKit.",
+        product: "I own products end to end, from problem discovery and prototype to deployment and iteration. Four launches from zero, with real users.",
+        devrel:  "40+ technical explainers, 1M+ views and 25K+ followers. I turn complex AI into demos and tutorials people can actually follow.",
+        gtm:     "An engineer who sells: 150+ cold calls and messages, 50K+ organic visits and a brand partnership with Paradise, on top of 4 years of production AI."
+      };
+      const pitch = document.getElementById('lens-pitch');
+      const tagged = document.querySelectorAll('[data-for]');
+      const resetBtn = document.getElementById('picker-reset');
+      resetBtn.addEventListener('click', () => apply('all', true));
 
-  <script>
-    const typingEl = document.getElementById('typing-animation');
-    const typingTexts = [
-      'Software Engineer  ',
-      'AI Systems Builder  ',
-      'Cloud and DevOps  ',
-      'Full Stack Developer  ',
-    ];
-    function playTyping(text) {
-      for (let i = 0; i < text.length; i++) {
-        setTimeout(() => { typingEl.textContent += text[i]; }, i * 90);
+      function apply(key, updateUrl) {
+        const lens = lenses[key] ? key : 'all';
+        document.body.dataset.lens = lens;
+        pitch.textContent = lenses[lens];
+        tagged.forEach(el => {
+          const match = lens === 'all' || el.dataset.for.split(' ').includes(lens);
+          el.classList.toggle('is-match', lens !== 'all' && match);
+          el.classList.toggle('is-dim', !match);
+        });
+        document.querySelectorAll('input[name="lens"]').forEach(i => { i.checked = i.value === lens; });
+        resetBtn.hidden = lens === 'all';
+        if (updateUrl) {
+          const url = new URL(window.location);
+          if (lens === 'all') url.searchParams.delete('for'); else url.searchParams.set('for', lens);
+          history.replaceState(null, '', url);
+        }
       }
-      setTimeout(() => {
-        typingEl.textContent = '';
-        playTyping(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-      }, text.length * 90 + 800);
-    }
-    playTyping(typingTexts[0]);
-  </script>
 
+      document.querySelectorAll('input[name="lens"]').forEach(input => {
+        input.addEventListener('change', () => apply(input.value, true));
+      });
+      apply(new URLSearchParams(window.location.search).get('for') || 'all', false);
+
+      const copyBtn = document.getElementById('copy-email');
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(copyBtn.dataset.email);
+          copyBtn.textContent = 'Email copied';
+        } catch (e) {
+          copyBtn.textContent = 'Copy failed, select the address';
+        }
+        setTimeout(() => { copyBtn.textContent = 'Copy email'; }, 2200);
+      });
+    })();
+  </script>
 </body>
 </html>
